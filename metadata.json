@@ -1,0 +1,6 @@
+{
+  "name": "새일센터 AI 자소서 컨설팅",
+  "description": "여성새로일하기센터 20년 경력 수석 컨설턴트 AI의 경력단절 여성 맞춤형 자기소개서 분석 및 첨삭 리포트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
